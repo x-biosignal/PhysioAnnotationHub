@@ -1,5 +1,11 @@
 # Changelog
 
+## PhysioAnnotationHub 0.2.2
+
+- [`getCoreSet()`](https://x-biosignal.github.io/PhysioAnnotationHub/reference/getCoreSet.md)
+  checks for a single condition name. Multiple names could silently
+  select only part of a Core Set through vector recycling.
+
 ## PhysioAnnotationHub 0.2.1
 
 ### Documentation

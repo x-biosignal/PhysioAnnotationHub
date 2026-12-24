@@ -9,7 +9,7 @@ here runs offline – nothing is downloaded at run time.
 ``` r
 
 library(PhysioAnnotationHub)
-#> PhysioAnnotationHub v0.2.1 - Anatomical Knowledge Graph for Physio-Ecosystem
+#> PhysioAnnotationHub v0.2.2 - Anatomical Knowledge Graph for Physio-Ecosystem
 ```
 
 ## Load the hub

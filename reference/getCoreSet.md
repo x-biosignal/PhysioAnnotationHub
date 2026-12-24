@@ -15,7 +15,8 @@ getCoreSet(condition, level = c("brief", "comprehensive"), hub = NULL)
 
 - condition:
 
-  Condition name (e.g. `"Stroke"`); case-insensitive.
+  A single non-empty condition name (e.g. `"Stroke"`), matched
+  case-insensitively.
 
 - level:
 
